@@ -1,0 +1,4 @@
+id,athleteId,fecha,tipo,valor,ubicacionTipo,pais
+1,1,2025-09-27,TIROS A GOL,5.0,INTERNACIONAL,ALEMANIA
+2,2,2025-09-27,TIROS A GOL,2.0,INTERNACIONAL,ALEMANIA
+3,2,2025-10-27,TIROS A GOL,10.0,nacional,Guatemala
